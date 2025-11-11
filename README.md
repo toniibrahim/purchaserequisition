@@ -363,4 +363,4 @@ For support and questions:
 
 **Version:** 1.0.0
 **Last Updated:** 2025-01-11
-**Developed by:** [Your Company/Team Name]
+**Developed by:** [Toni Ibrahim]
