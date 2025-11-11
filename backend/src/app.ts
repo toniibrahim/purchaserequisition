@@ -17,6 +17,8 @@ import authRoutes from './routes/auth.routes';
 import prRoutes from './routes/pr.routes';
 import approvalRoutes from './routes/approval.routes';
 import budgetRoutes from './routes/budget.routes';
+import userManagementRoutes from './routes/userManagement.routes';
+import fileRoutes from './routes/file.routes';
 
 // Import middleware
 import ErrorMiddleware from './middleware/error.middleware';
@@ -74,6 +76,8 @@ app.use('/api/auth', authRoutes);
 app.use('/api/pr', prRoutes);
 app.use('/api/approval', approvalRoutes);
 app.use('/api/budget', budgetRoutes);
+app.use('/api/user-management', userManagementRoutes);
+app.use('/api/files', fileRoutes);
 
 // SAP B1 master data endpoints
 app.get('/api/sap/items', async (req, res) => {
